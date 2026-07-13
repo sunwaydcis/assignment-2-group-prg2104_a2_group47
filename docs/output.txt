@@ -1,0 +1,12 @@
+Loaded 5 transaction lines from data/sample.csv
+
+Products with highest cancellation rates
+1. 85123A                                   50.00% cancelled, GBP 15.30 lost
+2. 22423                                    50.00% cancelled, GBP 12.75 lost
+3. 71053                                    0.00% cancelled, GBP 0.00 lost
+
+Customer segments with highest cancellation rates
+1. United Kingdom                           50.00% cancelled, GBP 15.30 lost
+2. France                                   33.33% cancelled, GBP 12.75 lost
+
+Potential revenue lost through cancelled transactions: GBP 28.05
