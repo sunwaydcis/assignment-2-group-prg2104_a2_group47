@@ -1,7 +1,10 @@
-ThisBuild / scalaVersion := "3.3.7"
+ThisBuild / scalaVersion := "3.3.8"
 
-Compile / scalacOptions ++= Seq("-Wunused:all")
+lazy val root = project
+  .in(file("."))
+  .settings(
+    name := "UKOnlineRetailAnalysis",
 
-libraryDependencies += "com.github.tototoshi" %% "scala-csv" % "2.0.0"
-
-Compile / run / fork := true
+    libraryDependencies +=
+      "com.github.tototoshi" %% "scala-csv" % "2.0.0"
+  )
