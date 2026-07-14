@@ -1,12 +1,21 @@
-Loaded 5 transaction lines from data/sample.csv
+===== Q1 Top 5 Countries by Revenue =====
+1. United Kingdom: 8187806.364001113
+2. Netherlands: 284661.54000000015
+3. EIRE: 263276.81999999826
+4. Germany: 221698.20999999862
+5. France: 197403.90000000002
 
-Products with highest cancellation rates
-1. 85123A                                   50.00% cancelled, GBP 15.30 lost
-2. 22423                                    50.00% cancelled, GBP 12.75 lost
-3. 71053                                    0.00% cancelled, GBP 0.00 lost
+===== Q2 Total Quantity Sold Per Country =====
+United Kingdom : 4263829
+Netherlands : 200128
+EIRE : 142637
+Germany : 117448
+France : 110480
+Australia : 83653
+Sweden : 35637
+Switzerland : 30325
+Spain : 26824
+Japan : 25218
 
-Customer segments with highest cancellation rates
-1. United Kingdom                           50.00% cancelled, GBP 15.30 lost
-2. France                                   33.33% cancelled, GBP 12.75 lost
-
-Potential revenue lost through cancelled transactions: GBP 28.05
+===== Q3 High Performing Countries =====
+United Kingdom | Orders: 23494 | Avg Revenue: 348.5062724100244
