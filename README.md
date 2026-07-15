@@ -43,3 +43,24 @@ analyses.
 - sbt 1.12.11
 - scala-csv 2.0.0 (declared in `build.sbt`)
 
+## Instructions to run the code
+1. Clone this repository:
+```bash
+   git clone https://github.com/sunwaydcis/assignment-2-group-prg2104_a2_group47.git
+```
+2. Extract `data.csv.zip` to `src/main/resources/`
+3. Delete the `dat` placeholder file in `src/main/resources/`
+4. Navigate to the project directory:
+```bash
+   cd UKOnlineRetailAnalysis
+```
+5. Compile:
+```bash
+   sbt clean compile
+```
+6. Run:
+```bash
+   sbt run
+```
+
+
