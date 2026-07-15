@@ -63,4 +63,6 @@ analyses.
    sbt run
 ```
 
+## Sample Output
+See `docs/output.txt` for a full sample run.
 
