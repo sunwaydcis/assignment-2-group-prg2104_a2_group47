@@ -7,3 +7,19 @@ Dataset: 2
 - Coder: [Sherlyn Callista Hutama Pribadi] — Section 1 analytical questions (Main.scala: Q1, Q2, Q3)
 - Documenter: [Waniya Mehak] — README, Section 2 discussion, AI Interaction Log
 
+## Project Structure
+.
+├── build.sbt
+├── project/
+│   └── build.properties
+├── src/main/
+│   ├── resources/
+│   │   └── data.csv
+│   └── scala/
+│       ├── CaseClass.scala
+│       ├── CSVLoader.scala
+│       └── Main.scala
+├── docs/
+│   └── output.txt
+└── data.csv.zip
+
