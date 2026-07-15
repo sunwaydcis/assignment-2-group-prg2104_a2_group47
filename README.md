@@ -5,7 +5,7 @@ Dataset: 2
 ## Roles
 - Architect: [Vitalii Markov] — data model (CaseClass.scala), CSV loading (CSVLoader.scala)
 - Coder: [Sherlyn Callista Hutama Pribadi] — Section 1 analytical questions (Main.scala: Q1, Q2, Q3)
-- Documenter: [Waniya Mehak] — README, Section 2 discussion, AI Interaction Log
+- Documenter: [Waniya Mehak] — README, Section 2 discussion, AI Interaction Log,Section 1,2,3 answers (.docx)
 
 ## Project Structure
 .
