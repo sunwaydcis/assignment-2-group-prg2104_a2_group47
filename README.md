@@ -23,3 +23,12 @@ Dataset: 2
 │   └── output.txt
 └── data.csv.zip
 
+## Design Notes
+`CaseClass.scala` defines `Retail` (one transaction line) and `CountryRevenue`
+(country + aggregated revenue). `CSVLoader.scala` reads `data.csv` from the
+classpath via `getResourceAsStream`, parses each row with a
+for-comprehension over `Option`s (`toIntOption`, `toDoubleOption`), and
+returns `Try[List[Retail]]` — no exception escapes to the caller.
+`Main.scala` pattern-matches on `Success`/`Failure` and runs all three
+analyses.
+
