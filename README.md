@@ -1,20 +1,33 @@
-# PRG2104 Assignment 2 — UK Online Retail
+# PRG2104 Assignment 2 — UK Online Retail (Group 47)
 
-Dataset: [E-Commerce Data](https://www.kaggle.com/datasets/carrie1/ecommerce-data) (curated shortlist #2).
+Dataset: 2
 
-## Architect scope
+## Roles
+- Architect: [Vitalii Markov] — data model (CaseClass.scala), CSV loading (CSVLoader.scala)
+- Coder: [Sherlyn Callista Hutama Pribadi] — Section 1 analytical questions (Main.scala: Q1, Q2, Q3)
+- Documenter: [Waniya Mehak] — README, Section 2 discussion, AI Interaction Log
 
-`src/main/scala/Main.scala` defines the `RetailTransaction` case class, loads and validates the CSV through `RetailDataLoader`, and exposes the high-level cancellation pipeline in `CancellationAnalysis`. File and parsing failures return `Either[String, ...]`; no I/O exception is exposed to the user.
+## Section 1 question targets
+- Q1 (Top-N): Top 5 countries by total revenue
+- Q2 (Aggregation by group): Total quantity sold per country
+- Q3 (Filter + relational pipeline): Countries with more than 1000 orders
+  AND average revenue per order above the dataset-wide average
 
-The dataset has no named segment column, so `Country` is used as the customer-segment proxy. A cancellation is an invoice number beginning with `C`. Potential lost revenue is calculated as `abs(Quantity) * UnitPrice` for cancelled rows. Cancellation rate is cancelled line count divided by total line count within each product or country.
+## Design notes
+`CaseClass.scala` defines `Retail` (one transaction line) and
+`CountryRevenue` (country + aggregated revenue). `CSVLoader.scala` reads
+`data.csv` from the classpath via `getResourceAsStream`, parses each row
+with a for-comprehension over `Option`s (`toIntOption`, `toDoubleOption`),
+and returns `Try[List[Retail]]` — no exception escapes to the caller.
+`Main.scala` pattern-matches on `Success`/`Failure` and runs all three
+analyses.
 
 ## Run
 
-Place the Kaggle CSV at `data/ecommerce-data.csv`, then run:
+Place the extracted Kaggle CSV at `src/main/resources/data.csv`, then run:
 
-```text
-sbt clean compile
-sbt "run data/ecommerce-data.csv"
-```
+    sbt clean compile
+    sbt run
 
-The program prints the five products, five country segments, and total potential revenue lost.
+The program prints the top 5 countries by revenue, quantity sold per
+country, and high-performing countries (Q3).
