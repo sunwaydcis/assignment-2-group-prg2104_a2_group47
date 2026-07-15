@@ -32,3 +32,14 @@ returns `Try[List[Retail]]` — no exception escapes to the caller.
 `Main.scala` pattern-matches on `Success`/`Failure` and runs all three
 analyses.
 
+## Section 1 Question Targets
+- **Q1 (Top-N):** Top 5 countries by total revenue
+- **Q2 (Aggregation by group):** Total quantity sold per country
+- **Q3 (Filter + relational pipeline):** Countries with more than 1000
+  orders AND average revenue per order above the dataset-wide average
+
+## Requirements
+- Scala 3.3.8
+- sbt 1.12.11
+- scala-csv 2.0.0 (declared in `build.sbt`)
+
